@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: 'Be Vietnam Pro', sans-serif;
+  background-color: #f0fdf4; /* Green-50 */
+  background-image: 
+    radial-gradient(at 0% 0%, hsla(152, 76%, 85%, 1) 0, transparent 50%), 
+    radial-gradient(at 50% 0%, hsla(168, 75%, 80%, 1) 0, transparent 50%), 
+    radial-gradient(at 100% 0%, hsla(142, 70%, 88%, 1) 0, transparent 50%);
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent; 
+}
+::-webkit-scrollbar-thumb {
+  background: #10b981; /* Emerald-500 */
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #059669; 
+}
